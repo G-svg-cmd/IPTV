@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 group-title="Domashniy TEST",01 Домашний - IPTV-org
+http://31.148.5.241/kanal_14/index.m3u8
+#EXTINF:-1 group-title="Domashniy TEST",02 Домашний - Казахстан
+https://fs.uplink.kz/domashniy/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Domashniy TEST",03 Домашний - Televizor24
+https://streaming.televizor-24-tochka.ru/live/17.m3u8
+#EXTINF:-1 group-title="Domashniy TEST",04 Домашний - Ngenix
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
+#EXTINF:-1 group-title="Domashniy TEST",05 Домашний +7
+http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_7/variant.m3u8
+#EXTINF:-1 group-title="Domashniy TEST",06 Домашний HD
+http://178.217.72.66:8080/Domashniy/index.m3u8
+#EXTINF:-1 group-title="Domashniy TEST",07 Домашний International
+http://85.117.61.97:8000/play/a01i/index.m3u8
+#EXTINF:-1 group-title="Domashniy TEST",08 Домашний International - SkyGo Mongolia
+https://cdn4.skygo.mn/live/disk1/Domashni/HLSv3-FTA/Domashni.m3u8
+#EXTINF:-1 group-title="Domashniy TEST",09 Домашний - Euroasia
+http://stream.euroasia.lfstrm.tv/domashniy/1/index.m3u8
+#EXTINF:-1 group-title="Domashniy TEST",10 Домашний - alternate IP
+http://185.32.44.154/domashniy/index.m3u8
+#EXTINF:-1 group-title="Domashniy TEST",11 Домашний - McQuack
+http://stream.mcquack.net/227/index.m3u8
+#EXTINF:-1 group-title="Domashniy TEST",12 Домашний - Ruslana
+http://streamer1.ruslanatv.ru/russia/domashniy_sd_new_2023/playlist.m3u8
+#EXTINF:-1 group-title="December UK",13 Celeb TV UK
+https://tv.phil.rocks/live/stream.m3u8
+#EXTINF:-1 group-title="December USA",14 World Channel PBS
+https://world.lls.pbs.org/index.m3u8
+#EXTINF:-1 group-title="December USA",15 World Channel WGTV
+https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8
+#EXTINF:-1 group-title="December Canada",16 Stingray DJAZZ - Pluto
+https://jmp2.uk/plu-696689d13b9ce349c9be3a18.m3u8
+#EXTINF:-1 group-title="December Canada",17 Stingray DJAZZ - Samsung
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="December Canada",18 Stingray Everything 80s - Samsung
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="December Canada",19 Stingray Everything 80s - alternate
+https://ott-linear-channels.stingray.com/v1/master/734895816ccb1e836f8c1e81f772244d9be0077c/128/master.m3u8
+#EXTINF:-1 group-title="December Canada",20 Stingray Hit List
+https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
